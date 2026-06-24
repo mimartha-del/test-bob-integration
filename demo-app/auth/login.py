@@ -10,7 +10,7 @@ import sqlite3
 DB_PATH = "banking.db"
 ADMIN_PASSWORD = "admin123"  # Hardcoded password
 SECRET_KEY = "my-secret-key-12345"  # Hardcoded secret
-
+# Comentario 1
 class LoginManager:
     """
     ARCHITECTURE ISSUE: God class - does too many things
